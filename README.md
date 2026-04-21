@@ -3,6 +3,9 @@
 **Time-series forecasting that splits a signal into frequency bands and lets each band decide how much
 computation it needs.**
 
+> 🚧 **Not released yet.** This repository is being prepared. The full method, code and results will be
+> published together with the paper (planned for January 2027).
+
 ## What FARM does
 
 - **Frequency bands.** The input window is split into frequency bands that add up exactly to the original signal.
@@ -10,3 +13,31 @@ computation it needs.**
 - **Adaptive depth.** For every window and band, FARM decides how deep to compute, so simple windows stay cheap.
 - **Explainable output.** Besides the forecast and its uncertainty, FARM reports which bands drive the forecast and
   how hard each window was — signals that can be used for early warning.
+
+## Install
+
+```bash
+pip install farm-forecast            # after the release
+# or from source
+pip install -e .
+```
+
+## Quick start
+
+```python
+from farm import farm_forecast
+
+result = farm_forecast(values, horizon=30)     # values: history of one sensor, oldest first
+result["forecast"], result["lower_95"], result["upper_95"]
+result["diagnostics"]                          # weight and depth per frequency band
+```
+
+More in the documentation: [tutorials](docs/tutorials/), [theory](docs/theory/), [benchmarks](docs/benchmarks.md).
+
+## Author
+
+Hassan Al Ouatiq, Polzunov Altai State Technical University. Scientific supervisor: Prof. S. P. Pronin.
+
+## License
+
+To be chosen at release.
