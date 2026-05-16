@@ -9,7 +9,7 @@ description = "FARM: Frequency-Adaptive Recursive Mixture for multi-scale time-s
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [{ name = "Hassan Al Ouatiq", email = "alh@dr.com" }]
-dependencies = ["numpy>=1.23"]
+dependencies = ["numpy>=1.23", "torch>=2.0"]
 # license: chosen at the public release (see RELEASE_CHECKLIST.md)
 
 [project.optional-dependencies]
