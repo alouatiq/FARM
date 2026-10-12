@@ -34,6 +34,11 @@ result["diagnostics"]                          # weight and depth per frequency 
 
 More in the documentation: [tutorials](docs/tutorials/), [theory](docs/theory/), [benchmarks](docs/benchmarks.md).
 
+## History
+
+FARM has been developed since September 2025, first as private drafts during doctoral studies at Polzunov
+Altai State Technical University, then in a research repository. See [CHANGELOG.md](CHANGELOG.md).
+
 ## Author
 
 Hassan Al Ouatiq, Polzunov Altai State Technical University. Scientific supervisor: Prof. S. P. Pronin.
