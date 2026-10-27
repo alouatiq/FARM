@@ -1,0 +1,26 @@
+site_name: FARM — Frequency-Adaptive Recursive Mixture
+repo_url: https://github.com/alouatiq/FARM
+theme:
+  name: material
+  features: [navigation.sections, content.code.copy]
+markdown_extensions:
+  - pymdownx.arithmatex: {generic: true}
+  - admonition
+  - tables
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
+plugins:
+  - search
+  - mkdocstrings
+nav:
+  - Home: index.md
+  - Tutorials:
+      - Quick start: tutorials/01_quickstart.md
+      - Your own data: tutorials/02_your_own_data.md
+      - Bands and depth: tutorials/03_bands_and_depth.md
+      - Early warning: tutorials/04_early_warning.md
+  - Theory:
+      - Mathematical formulation: theory/formulation.md
+      - Comparison with other models: theory/comparison.md
+  - Benchmarks: benchmarks.md
+  - API reference: api.md
