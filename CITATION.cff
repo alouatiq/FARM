@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use FARM, please cite it as below. The paper reference will be added at release."
+title: "FARM: Frequency-Adaptive Recursive Mixture for multi-scale time-series forecasting"
+type: software
+authors:
+  - family-names: "Al Ouatiq"
+    given-names: "Hassan"
+    affiliation: "Polzunov Altai State Technical University"
+    email: "alh@dr.com"
+repository-code: "https://github.com/alouatiq/FARM"
+version: "0.2.0"
+# date-released, license and preferred-citation (the paper) are set at release
