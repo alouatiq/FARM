@@ -8,7 +8,7 @@
 ![python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-1f6f8b)
 ![pytorch](https://img.shields.io/badge/PyTorch-%E2%89%A5%202.0-1f6f8b)
 ![paper](https://img.shields.io/badge/paper-under%20review-9aa5b1)
-[![license](https://img.shields.io/badge/license-all%20rights%20reserved-22303c)](LICENSE)
+[![license](https://img.shields.io/badge/license-non--commercial-22303c)](https://github.com/alouatiq/FARM/blob/main/LICENSE)
 
 </div>
 
@@ -17,7 +17,7 @@ drift, a daily cycle and fast fluctuations. It cuts the input window into freque
 band its own small recurrent-depth network, and adds the band forecasts to a linear path. Besides the
 forecast it returns a 95 % interval and, for each band, its weight and how deep the network went.
 
-<p align="center"><img src="assets/benchmark_rank.png" width="720" alt="Mean rank of FARM and five baselines"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/alouatiq/FARM/main/assets/benchmark_rank.png" width="720" alt="Mean rank of FARM and five baselines"></p>
 
 ## Highlights
 
@@ -54,7 +54,7 @@ flowchart LR
 4. Each band forecast is scaled by a weight from 0 to 1 and added to a linear forecast of the whole window.
    An optional attention step lets the channels of one band exchange information.
 
-<p align="center"><img src="assets/band_decomposition.png" width="640" alt="A synthetic window split into four bands"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/alouatiq/FARM/main/assets/band_decomposition.png" width="640" alt="A synthetic window split into four bands"></p>
 
 ## Results on public data
 
@@ -63,7 +63,7 @@ Electricity, Traffic, Exchange and ILI. Lookback 336 steps (ILI 104), four horiz
 the same splits and scaling for every model. FARM's setting for each dataset was chosen on validation data
 only.
 
-<p align="center"><img src="assets/benchmark_mae_map.png" width="680" alt="FARM MAE relative to each baseline"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/alouatiq/FARM/main/assets/benchmark_mae_map.png" width="680" alt="FARM MAE relative to each baseline"></p>
 
 | Compared with | FARM lower MAE in | Median change of MAE | Wilcoxon p (MAE) |
 |---|:---:|:---:|:---:|
@@ -78,16 +78,30 @@ Exchange (exchange rates, close to a random walk) the plain last value beats eve
 Full tables with mean ± std: [benchmarks/results/summary.md](benchmarks/results/summary.md); every single
 run: [benchmarks/results/results.csv](benchmarks/results/results.csv).
 
-<p align="center"><img src="assets/benchmark_cost.png" width="620" alt="Accuracy against training time"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/alouatiq/FARM/main/assets/benchmark_cost.png" width="620" alt="Accuracy against training time"></p>
 
 ## Install
 
 ```bash
-git clone https://github.com/alouatiq/FARM.git
-cd FARM
-pip install -e .                 # numpy and torch
-pip install -e ".[test]"         # + pytest, to run the tests
+pip install farm-forecast
 ```
+
+Or a specific release, or the latest code:
+
+```bash
+pip install https://github.com/alouatiq/FARM/releases/download/v0.3.0/farm_forecast-0.3.0-py3-none-any.whl
+pip install git+https://github.com/alouatiq/FARM.git
+```
+
+For development (tests, benchmark, figures):
+
+```bash
+git clone https://github.com/alouatiq/FARM.git && cd FARM
+pip install -e ".[test,benchmarks]"
+```
+
+FARM needs Python 3.10 or newer, NumPy and PyTorch 2. On import it prints a one-line licence notice; set
+`FARM_QUIET=1` to hide it.
 
 ## Quick start
 
@@ -156,7 +170,7 @@ Every folder has its own README that explains its files.
 ## Citation
 
 A paper describing FARM is under review. Until it is published, please cite the software
-([CITATION.cff](CITATION.cff)):
+([CITATION.cff](https://github.com/alouatiq/FARM/blob/main/CITATION.cff)):
 
 ```bibtex
 @software{al_ouatiq_farm_2026,
@@ -170,8 +184,10 @@ A paper describing FARM is under review. Until it is published, please cite the 
 
 ## Licence
 
-Copyright © 2025-2026 Hassan Al Ouatiq. **All rights reserved.** The code is public so that the results can
-be checked and reproduced; any other use needs written permission. See [LICENSE](LICENSE).
+FARM is **free for non-commercial use**: research, teaching, study and evaluation, including publishing the
+results you obtain with it. **Commercial use needs written permission** (alh@dr.com). It is not open-source
+software: copyright © 2025-2026 Hassan Al Ouatiq, all rights reserved apart from these terms. Full text:
+[LICENSE](https://github.com/alouatiq/FARM/blob/main/LICENSE); in Python: `farm.license()`.
 
 ## Author
 

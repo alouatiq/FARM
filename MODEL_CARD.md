@@ -4,7 +4,7 @@
 |---|---|
 | Model | FARM — Frequency-Adaptive Recursive Mixture (time-series forecasting) |
 | Version | 0.3.0 |
-| Licence | all rights reserved (see LICENSE) |
+| Licence | free for non-commercial use; commercial use needs written permission (see LICENSE) |
 | Author | Hassan Al Ouatiq, Polzunov Altai State Technical University |
 | Input / output | a window of past values of one or several series → a multi-step forecast, a 95 % band and diagnostics |
 

@@ -1,22 +1,27 @@
 FARM: Frequency-Adaptive Recursive Mixture
 Copyright (c) 2025-2026 Hassan Al Ouatiq. All rights reserved.
 
-This repository is published so that the method and the reported results can be read, checked and
-reproduced. No licence to the software is granted beyond the following:
+FARM is not open-source software. The copyright holder grants you only the following rights.
 
-1. You may view the source code and the documentation, and run them on your own computer for the sole
-   purpose of reading, evaluating or reproducing the published results.
+1. Non-commercial use is allowed. You may install, run and study the software, and use it for research,
+   teaching, study and evaluation, including publishing the results you obtain with it, provided that
+   the use is not commercial.
 
-2. You may not copy, modify, merge, publish, distribute, sublicense or sell the software or any part of
-   it, use it in another product or service, or use it commercially, without prior written permission
-   from the copyright holder.
+2. Commercial use is not allowed without prior written permission from the copyright holder. This
+   includes use in a product or service, use inside a company for its business, paid consulting or
+   services based on the software, and selling the software or any part of it.
 
-3. Scientific use of the method described in the accompanying paper is welcome; please cite the paper
-   (see CITATION.cff).
+3. You may not redistribute the software, modified or unmodified, or publish modified versions, without
+   prior written permission. Installing it from the official sources (this repository, its releases and
+   the package "farm-forecast" on PyPI) is always allowed.
+
+4. Scientific work that uses FARM or its method should cite it (see CITATION.cff).
+
+5. The copyright holder may grant other licences, including commercial licences, on request.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
 LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
 EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR ITS USE.
 
-Permission requests: alh@dr.com
+Permission requests and commercial licences: alh@dr.com
