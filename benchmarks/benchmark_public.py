@@ -1,5 +1,5 @@
 """
-Public-benchmark evaluation of FARM-TS (article S1). No industrial data.
+Public-benchmark evaluation of FARM-TS. Public data only.
 
 Protocol (as in Informer / Autoformer / DLinear / PatchTST, so numbers are comparable with published tables)
   datasets  standard versions from the THUML Time-Series-Library (Hugging Face, CC BY 4.0), in data/public/:
@@ -25,9 +25,8 @@ Models
   farm     FARM-TS (src/farm/model.py), setting FARM_BASE selected on ETTh1 validation; farm_k1, farm_nogate,
            farm_nores are the ablations (one spectral band, no depth gate, no resonance)
 
-Outputs (local): reports/s1_farm_benchmark/local/{results.csv, summary.md}
-Run:  python packages/FARM/benchmarks/benchmark_public.py --datasets ETTh1 --horizons 96 --models naive,dlinear,farm --seeds 0
-      (GPU: third_party/venv_gpu/Scripts/python packages/FARM/benchmarks/benchmark_public.py ...)
+Outputs (in BENCH_OUT, default results/): results.csv, summary.md
+Run:  python benchmarks/benchmark_public.py --datasets ETTh1 --horizons 96 --models naive,dlinear,farm --seeds 0
 """
 
 from __future__ import annotations
@@ -58,7 +57,7 @@ from farm import FARMTS, FARMTSConfig  # noqa: E402
 DATA = Path(os.environ.get("BENCH_DATA", RESEARCH / "data" / "public" if IN_RESEARCH else FARM_ROOT / "data"))
 OUT = Path(os.environ.get("BENCH_OUT", RESEARCH / "reports" / "s1_farm_benchmark" / "local" if IN_RESEARCH
                           else FARM_ROOT / "results"))
-# FARM setting selected on the validation part of ETTh1, H = 96 (packages/FARM/benchmarks/tune_farm_public.py), then kept fixed
+# FARM setting selected on the validation part of ETTh1, H = 96 (benchmarks/tune_farm_public.py), then kept fixed
 FARM_BASE = dict(d_model=32, n_bands=2, max_depth=4, dropout=0.2, loss="huber")
 FARM_LR = 5e-4
 MAX_TRAIN = 200_000     # windows drawn per training epoch (all of them when the training part is smaller)
@@ -384,7 +383,7 @@ FARM_CANDIDATES = {   # searched per dataset on validation; the base setting is 
 def selected_farm(ds: str) -> dict:
     f = OUT / "farm_selected.json"
     if not f.exists():
-        raise FileNotFoundError(f"{f} missing: run packages/FARM/benchmarks/select_farm_public.py first")
+        raise FileNotFoundError(f"{f} missing: run benchmarks/select_farm_public.py first")
     return FARM_CANDIDATES[json.loads(f.read_text(encoding="utf-8"))[ds]]
 
 

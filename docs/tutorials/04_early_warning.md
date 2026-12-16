@@ -4,6 +4,7 @@ FARM's interval is $\hat y_h \pm 1.96\,\sigma_h$, so the forecast also gives a p
 leaves a tolerance band $[l, u]$ within the horizon:
 
 ```python
+# needs SciPy: pip install scipy
 import numpy as np
 from scipy.stats import norm
 

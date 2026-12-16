@@ -1,12 +1,12 @@
 """
-Design and hyperparameter selection for FARM-TS on public benchmarks (article S1), on VALIDATION data only.
+Design and hyperparameter selection for FARM-TS on public benchmarks, on VALIDATION data only.
 
 Each candidate setting is trained on several datasets and horizons and scored by its validation MSE relative to
 DLinear trained under the same rules (ratio < 1 = better than DLinear). A candidate is kept only if it helps on
 average over the datasets, so the design is not fitted to one dataset. Test data are never touched here.
 
-Outputs (local): reports/s1_farm_benchmark/local/design_search.csv
-Run:  third_party/venv_gpu/Scripts/python packages/FARM/benchmarks/tune_farm_public.py --candidates base,lb512,mse
+Outputs (in BENCH_OUT): design_search.csv
+Run:  python benchmarks/tune_farm_public.py --candidates base,lb512,mse
 """
 
 from __future__ import annotations

@@ -1,5 +1,5 @@
 """
-Per-dataset choice of the FARM-TS setting for article S1, on VALIDATION data only.
+Per-dataset choice of the FARM-TS setting, on VALIDATION data only.
 
 For every dataset, each candidate in benchmark_public.FARM_CANDIDATES (depth gate on/off, width 32/128,
 cross-channel resonance on/off) is trained once (seed 0) at a short and a long horizon. The candidate with the lowest
@@ -8,7 +8,7 @@ The authors of PatchTST, iTransformer and TimeMixer also set their models per da
 fixed rule on validation data, and test data are never used.
 
 Outputs (in the benchmark output folder): farm_selection.csv, farm_selected.json
-Run:  python packages/FARM/benchmarks/select_farm_public.py --datasets ETTh1,ETTh2
+Run:  python benchmarks/select_farm_public.py --datasets ETTh1,ETTh2
 """
 
 from __future__ import annotations

@@ -147,7 +147,11 @@ tests/             unit tests, run on Python 3.10 to 3.12 on every push
 benchmarks/        benchmark scripts, the selection on validation data, all results
 assets/            figures of this page and the script that makes them
 docs/              documentation (method, tutorials, API)
+examples/          pointers to the runnable tutorial code
+.github/workflows/ automatic checks: tests on every push, documentation build
 ```
+
+Every folder has its own README that explains its files.
 
 ## Citation
 
