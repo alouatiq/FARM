@@ -1,10 +1,14 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 — December 2026
+- Public repository: README with figures, documentation pages, LICENSE (all rights reserved).
+- Figures made from the benchmark results (`assets/make_figures.py`).
 - Public benchmark on 9 datasets against DLinear, PatchTST, iTransformer and TimeMixer.
 - Optional cross-channel step for multivariate data; per-dataset setting chosen on validation data.
 - Optional level anchor and spectral loss.
 - Packaging for a stand-alone repository (`src/` layout, documentation template).
+- Tests for the optional parts (scale floor, loss choice, level anchor, spectral loss, patch tokens,
+  cross-channel step); benchmark results and summary; band-decomposition figure.
 
 ## 0.2.0 — October 2026
 - Trainable FARM-TS in PyTorch: exact frequency-band split, weight-tied recursive learners, adaptive depth gate,

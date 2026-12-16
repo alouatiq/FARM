@@ -3,7 +3,8 @@
 | | |
 |---|---|
 | Model | FARM — Frequency-Adaptive Recursive Mixture (time-series forecasting) |
-| Version | 0.2.0 (not released) |
+| Version | 0.3.0 |
+| Licence | all rights reserved (see LICENSE) |
 | Author | Hassan Al Ouatiq, Polzunov Altai State Technical University |
 | Input / output | a window of past values of one or several series → a multi-step forecast, a 95 % band and diagnostics |
 
@@ -17,11 +18,16 @@ Prices of financial assets and other series close to a random walk (no model pre
 safety-critical decisions without an independent alarm (for example a tolerance check).
 
 ## Evaluation
-<!-- RELEASE: summary of the benchmark (9 public datasets, 5 seeds, MSE/MAE, comparison and ablations) -->
-Results on public benchmarks will be published with the paper.
+Nine public datasets (ETTh1, ETTh2, ETTm1, ETTm2, Weather, Electricity, Traffic, Exchange, ILI), four horizons
+each, five seeds, against PatchTST, iTransformer, TimeMixer, DLinear and DLinear with per-window normalisation.
+Mean rank of six models: 1.72 by MAE and 2.19 by MSE (best in both). The MAE gain over PatchTST is significant
+(Wilcoxon p = 0.004), the MSE gain is not (p = 0.53). On Exchange, a series close to a random walk, the last
+observed value beats every model. Details: `benchmarks/results/summary.md`.
 
 ## Limitations
 - Sudden faults that leave no trace in the recent history cannot be forecast; FARM complements a tolerance check.
+- The optional parts (depth gate, band weighting, channel attention) change the error by less than one per cent on
+  most datasets; validation decides whether to use them.
 - Accuracy depends on how well the forecast uncertainty is calibrated on held-out data.
 
 ## Data

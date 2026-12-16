@@ -1,0 +1,11 @@
+{
+ "ETTh1": "nogate",
+ "ETTh2": "nogate",
+ "ETTm1": "base",
+ "ETTm2": "nogate",
+ "Electricity": "d128_nogate",
+ "Exchange": "mix_d128",
+ "ILI": "mix",
+ "Traffic": "d128_nogate",
+ "Weather": "nogate"
+}

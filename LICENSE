@@ -1,0 +1,22 @@
+FARM: Frequency-Adaptive Recursive Mixture
+Copyright (c) 2025-2026 Hassan Al Ouatiq. All rights reserved.
+
+This repository is published so that the method and the reported results can be read, checked and
+reproduced. No licence to the software is granted beyond the following:
+
+1. You may view the source code and the documentation, and run them on your own computer for the sole
+   purpose of reading, evaluating or reproducing the published results.
+
+2. You may not copy, modify, merge, publish, distribute, sublicense or sell the software or any part of
+   it, use it in another product or service, or use it commercially, without prior written permission
+   from the copyright holder.
+
+3. Scientific use of the method described in the accompanying paper is welcome; please cite the paper
+   (see CITATION.cff).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Permission requests: alh@dr.com
