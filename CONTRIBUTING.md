@@ -11,3 +11,4 @@ Thank you for your interest in FARM.
 
 - **Licence:** FARM is free for non-commercial use but not open source (see LICENSE). By opening a pull request you agree that the author may
   use your contribution under the same terms.
+- **Releases:** made by the maintainer only, following [RELEASING.md](RELEASING.md).

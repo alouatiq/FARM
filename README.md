@@ -165,7 +165,7 @@ examples/          pointers to the runnable tutorial code
 .github/workflows/ automatic checks: tests on every push, documentation build, upload to PyPI on every release
 ```
 
-Every folder has its own README that explains its files.
+Every folder has its own README that explains its files. How versions are released: [RELEASING.md](RELEASING.md).
 
 ## Citation
 
