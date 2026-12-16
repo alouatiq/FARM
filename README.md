@@ -162,7 +162,7 @@ benchmarks/        benchmark scripts, the selection on validation data, all resu
 assets/            figures of this page and the script that makes them
 docs/              documentation (method, tutorials, API)
 examples/          pointers to the runnable tutorial code
-.github/workflows/ automatic checks: tests on every push, documentation build
+.github/workflows/ automatic checks: tests on every push, documentation build, upload to PyPI on every release
 ```
 
 Every folder has its own README that explains its files.
